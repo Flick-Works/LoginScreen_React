@@ -21,10 +21,9 @@
   flex-direction: column;
   min-height: 100svh;
   overflow: hidden;
-  padding: 28px clamp(24px, 6vw, 88px) 20px;
+  padding: 18px clamp(24px, 6vw, 88px) 16px;
   color: var(--text);
   background: var(--page);
-  transition: color 600ms ease, background 900ms ease;
 }
 
 .app-shell[data-theme='day'] {
@@ -128,9 +127,10 @@
   position: absolute;
   width: 118px;
   height: 118px;
+  backface-visibility: hidden;
   transition:
-    transform 1200ms cubic-bezier(0.34, 1.2, 0.4, 1),
-    opacity 850ms ease;
+    transform 850ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 550ms ease;
   will-change: transform, opacity;
 }
 
@@ -139,20 +139,20 @@
   top: 16%;
   left: 14%;
   opacity: 0;
-  transform: translate3d(-40px, 68vh, -100px) scale(0.65) rotate(-40deg);
+  transform: translate3d(-32px, 60vh, 0) scale(0.72);
 }
 
 .app-shell[data-theme='day'] .sun-body {
   opacity: 1;
-  transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+  transform: translate3d(0, 0, 0) scale(1);
 }
 
 .sun-halo {
   position: absolute;
-  inset: -42px;
+  inset: -52px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 224, 130, 0.55) 0%, rgba(255, 190, 92, 0.22) 45%, transparent 72%);
-  filter: blur(8px);
+  background: radial-gradient(circle, rgba(255, 224, 130, 0.48) 0%, rgba(255, 190, 92, 0.2) 38%, transparent 70%);
+  will-change: transform, opacity;
   animation: sun-pulse 4.5s ease-in-out infinite;
 }
 
@@ -178,20 +178,19 @@
   top: 14%;
   right: 14%;
   opacity: 1;
-  transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+  transform: translate3d(0, 0, 0) scale(1);
 }
 
 .app-shell[data-theme='day'] .moon-body {
   opacity: 0;
-  transform: translate3d(40px, 68vh, -100px) scale(0.65) rotate(35deg);
+  transform: translate3d(32px, 60vh, 0) scale(0.72);
 }
 
 .moon-halo {
   position: absolute;
-  inset: -44px;
+  inset: -54px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(199, 184, 255, 0.42) 0%, rgba(140, 122, 235, 0.16) 46%, transparent 72%);
-  filter: blur(10px);
+  background: radial-gradient(circle, rgba(199, 184, 255, 0.38) 0%, rgba(140, 122, 235, 0.14) 40%, transparent 70%);
 }
 
 .moon-sphere {
@@ -224,11 +223,11 @@
   position: absolute;
   height: 36px;
   border-radius: 999px;
-  background: rgba(45, 42, 82, 0.55);
-  box-shadow: 0 12px 28px rgba(12, 10, 28, 0.35), inset 0 6px 12px rgba(185, 174, 240, 0.14);
-  filter: blur(0.6px);
-  transition: background 900ms ease, box-shadow 900ms ease;
-  animation: cloud-drift 26s ease-in-out infinite alternate;
+  background: rgba(45, 42, 82, 0.52);
+  box-shadow: 0 10px 24px rgba(12, 10, 28, 0.28), inset 0 6px 12px rgba(185, 174, 240, 0.14);
+  backface-visibility: hidden;
+  will-change: transform;
+  animation: cloud-drift 28s ease-in-out infinite alternate;
 }
 
 .cloud::before,
@@ -254,7 +253,7 @@
 }
 
 .cloud-one { top: 24%; left: 8%; width: 148px; }
-.cloud-two { top: 18%; right: 12%; width: 124px; animation-duration: 32s; animation-delay: -6s; }
+.cloud-two { top: 30%; right: 25%; width: 124px; animation-duration: 32s; animation-delay: -6s; }
 .cloud-three { top: 40%; left: 62%; width: 108px; animation-duration: 28s; animation-delay: -12s; }
 
 .app-shell[data-theme='day'] .cloud {
@@ -275,57 +274,10 @@
   left: 0;
   height: 220px;
   background: radial-gradient(ellipse at 50% 100%, rgba(132, 110, 235, 0.26) 0%, transparent 68%);
-  transition: background 900ms ease;
 }
 
 .app-shell[data-theme='day'] .horizon-glow {
   background: radial-gradient(ellipse at 50% 100%, rgba(255, 212, 168, 0.55) 0%, transparent 68%);
-}
-
-/* 3D Layered Hills */
-.landscape-hills {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  height: 44vh;
-  min-height: 240px;
-}
-
-.hill {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-}
-
-.hill path {
-  transition: fill 900ms ease;
-}
-
-.hill-far path {
-  fill: #1b1a3d;
-}
-
-.hill-mid path {
-  fill: #141432;
-}
-
-.hill-near path {
-  fill: #0b0c1e;
-}
-
-.app-shell[data-theme='day'] .hill-far path {
-  fill: #b8c6e8;
-}
-
-.app-shell[data-theme='day'] .hill-mid path {
-  fill: #8ea5d4;
-}
-
-.app-shell[data-theme='day'] .hill-near path {
-  fill: #647fb8;
 }
 
 @media (max-width: 760px) {
@@ -352,25 +304,25 @@
 .ambient {
   position: absolute;
   z-index: -1;
-  width: 360px;
+  width: 520px;
   aspect-ratio: 1;
   border-radius: 50%;
-  filter: blur(85px);
-  opacity: 0.13;
+  opacity: 0.18;
   pointer-events: none;
-  transition: background 500ms ease, opacity 500ms ease;
+  will-change: opacity;
+  transition: opacity 500ms ease;
 }
 
 .ambient-one {
-  top: 16%;
-  left: -250px;
-  background: #9281ff;
+  top: 10%;
+  left: -260px;
+  background: radial-gradient(circle, #9281ff 0%, transparent 68%);
 }
 
 .ambient-two {
-  right: -270px;
-  bottom: -180px;
-  background: #4a93bf;
+  right: -280px;
+  bottom: -200px;
+  background: radial-gradient(circle, #4a93bf 0%, transparent 68%);
 }
 
 [data-theme='day'] .ambient {
@@ -780,7 +732,7 @@ input:focus-visible {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 30px 0;
+  padding: 12px 0;
 }
 
 .login-card {
@@ -803,7 +755,7 @@ input:focus-visible {
 }
 
 .card-heading {
-  margin-bottom: 27px;
+  margin-bottom: 20px;
   text-align: center;
 }
 
@@ -886,11 +838,15 @@ input:focus-visible {
   opacity: 0.9;
 }
 
+.name-field {
+  margin-bottom: 14px;
+}
+
 .password-label {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-top: 20px;
+  margin-top: 14px;
 }
 
 .password-label label {
@@ -1117,7 +1073,19 @@ input:focus-visible {
 
 .page-footer div {
   display: flex;
-  gap: 22px;
+  align-items: center;
+  gap: 20px;
+}
+
+.social-footer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.social-footer-link svg {
+  width: 13px;
+  height: 13px;
 }
 
 .page-footer a {
@@ -1357,13 +1325,21 @@ input:focus-visible {
 }
 
 .sky-layer {
-  transform: scale(1.06) translate3d(calc(var(--px) * -14px), calc(var(--py) * -10px), 0);
-  transition: opacity 1100ms cubic-bezier(0.22, 1, 0.36, 1), transform 350ms ease-out;
+  transform: scale(1.06) translate3d(calc(var(--px) * -10px), calc(var(--py) * -7px), 0);
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+  transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .sky-stars {
-  transform: translate3d(calc(var(--px) * -8px), calc(var(--py) * -6px), 0);
-  transition: opacity 900ms ease, transform 400ms ease-out;
+  transform: translate3d(calc(var(--px) * -5px), calc(var(--py) * -4px), 0);
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+  transition: opacity 550ms ease;
+}
+
+.sky-scene {
+  contain: strict;
 }
 
 .login-panel {
@@ -1487,6 +1463,141 @@ input:focus-visible {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+/* =========================================================
+   Authentic Liquid Glass (powered by liquid-glass-react)
+   ========================================================= */
+.liquid-card-stage {
+  position: relative;
+  width: min(100%, 438px);
+}
+
+.liquid-login-glass .glass {
+  display: block !important;
+  box-shadow:
+    0 24px 64px rgba(0, 0, 0, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35) !important;
+  background: rgba(12, 16, 34, 0.16);
+}
+
+[data-theme='day'] .liquid-login-glass .glass {
+  box-shadow:
+    0 22px 58px rgba(24, 42, 78, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85) !important;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.login-card-content {
+  width: min(calc(100vw - 36px), 438px);
+  padding: 28px 36px 22px;
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.45;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.28);
+}
+
+[data-theme='day'] .login-card-content {
+  --text: #11162a;
+  --muted: #262e4a;
+  --subtle: #374060;
+  --accent: #4c33a8;
+  --notice: #3f2896;
+  --field-border: rgba(255, 255, 255, 0.72);
+  text-shadow: 0 1px 8px rgba(255, 255, 255, 0.55);
+}
+
+[data-theme='day'] .secure-note {
+  color: #27314f;
+  text-shadow: 0 1px 8px rgba(255, 255, 255, 0.5);
+}
+
+.input-wrap {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.26),
+    inset 0 -0.5px 0 rgba(255, 255, 255, 0.08);
+}
+
+[data-theme='day'] .input-wrap {
+  border-color: rgba(255, 255, 255, 0.78);
+  background: rgba(255, 255, 255, 0.55);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -0.5px 0 rgba(255, 255, 255, 0.3);
+}
+
+.social-button {
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.07);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.32);
+}
+
+[data-theme='day'] .social-button {
+  border-color: rgba(255, 255, 255, 0.78);
+  background: rgba(255, 255, 255, 0.56);
+  color: #11162a;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.92);
+}
+
+.submit-button {
+  border-radius: 14px;
+  text-shadow: none;
+  box-shadow:
+    0 12px 28px rgba(145, 118, 240, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+.theme-toggle {
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px) saturate(180%);
+  -webkit-backdrop-filter: blur(10px) saturate(180%);
+  box-shadow:
+    0 10px 24px rgba(0, 0, 0, 0.2),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.52);
+}
+
+[data-theme='day'] .theme-toggle {
+  border-color: rgba(255, 255, 255, 0.78);
+  background: rgba(255, 255, 255, 0.45);
+  box-shadow:
+    0 10px 24px rgba(42, 62, 108, 0.14),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.9);
+}
+
+.privacy-note {
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme='day'] .privacy-note {
+  color: rgba(255, 255, 255, 0.92);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.58);
+}
+
+[data-theme='day'] .privacy-note svg {
+  color: #e4dcff;
+}
+
+[data-theme='day'] .page-footer,
+[data-theme='day'] .page-footer a {
+  color: rgba(255, 255, 255, 0.86);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
+}
+
+[data-theme='day'] .page-footer a:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 760px) {
+  .login-card-content {
+    padding: 32px clamp(22px, 7vw, 38px) 26px;
   }
 }
 
