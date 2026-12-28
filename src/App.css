@@ -1576,6 +1576,20 @@ input:focus-visible {
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
 }
 
+[data-theme='day'] .signup-prompt {
+  color: rgba(255, 255, 255, 0.94);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.65);
+}
+
+[data-theme='day'] .signup-prompt a {
+  color: #efe9ff;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.65);
+}
+
+[data-theme='day'] .signup-prompt a:hover {
+  color: #ffffff;
+}
+
 [data-theme='day'] .privacy-note {
   color: rgba(255, 255, 255, 0.92);
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.58);
