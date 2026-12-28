@@ -9,13 +9,13 @@ A modern, buttery-smooth **3D React Login & Sign-Up Page** featuring authentic A
 
 ---
 
-## 📸 Visual Preview
+## 📸 Live Preview
+
+![Flick-Works 3D Liquid Glass Login — Night Mode](./docs/demo-night.jpg)
 
 | 🌙 Night Mode | ☀️ Day Mode |
 | :---: | :---: |
-| ![Night Alpine Landscape](./public/mountains-night.jpg) | ![Day Alpine Landscape](./public/mountains-day.jpg) |
-
-> **Tip:** To showcase a live recorded animation right here, drop a `demo.gif` into `public/` and reference it with `![Flick-Works Live Demo](./public/demo.gif)`.
+| ![Night Mode Demo](./docs/demo-night.jpg) | ![Day Mode Demo](./docs/demo-day.jpg) |
 
 ---
 
