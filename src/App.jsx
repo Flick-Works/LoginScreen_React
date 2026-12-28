@@ -119,8 +119,18 @@ function SkyBackdrop() {
   )
 }
 
+function getInitialTheme() {
+  try {
+    const saved = window.localStorage.getItem('flick-works-theme')
+    if (saved === 'day' || saved === 'night') return saved
+  } catch {
+    // Ignore storage access errors in restricted contexts
+  }
+  return 'night'
+}
+
 function App() {
-  const [theme, setTheme] = useState('night')
+  const [theme, setTheme] = useState(getInitialTheme)
   const [authMode, setAuthMode] = useState('signin')
   const [showPassword, setShowPassword] = useState(false)
   const [notice, setNotice] = useState('')
@@ -129,6 +139,14 @@ function App() {
   const contentRef = useRef(null)
   const parallaxRafRef = useRef(0)
   const isSignup = authMode === 'signup'
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem('flick-works-theme', theme)
+    } catch {
+      // Ignore storage access errors in restricted contexts
+    }
+  }, [theme])
 
   useEffect(() => {
     const el = contentRef.current
