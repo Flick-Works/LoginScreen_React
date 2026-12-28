@@ -67,10 +67,21 @@ function EyeIcon({ visible }) {
 }
 
 function SkyBackdrop() {
+  const base = import.meta.env.BASE_URL
   return (
     <div className="sky-scene" aria-hidden="true">
-      <div className="sky-layer sky-day" />
-      <div className="sky-layer sky-night" />
+      <div
+        className="sky-layer sky-day"
+        style={{
+          backgroundImage: `linear-gradient(180deg, rgba(164, 202, 240, 0.25) 0%, rgba(255, 228, 198, 0.12) 60%, rgba(16, 26, 48, 0.25) 100%), url('${base}mountains-day.jpg')`,
+        }}
+      />
+      <div
+        className="sky-layer sky-night"
+        style={{
+          backgroundImage: `linear-gradient(180deg, rgba(6, 9, 22, 0.28) 0%, rgba(16, 18, 42, 0.18) 60%, rgba(5, 7, 18, 0.42) 100%), url('${base}mountains-night.jpg')`,
+        }}
+      />
 
       <div className="sky-stars">
         <span className="sky-star s1" />

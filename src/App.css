@@ -65,16 +65,16 @@
 }
 
 .sky-day {
-  background:
-    linear-gradient(180deg, rgba(164, 202, 240, 0.25) 0%, rgba(255, 228, 198, 0.12) 60%, rgba(16, 26, 48, 0.25) 100%),
-    url('/mountains-day.jpg') center / cover no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   opacity: 0;
 }
 
 .sky-night {
-  background:
-    linear-gradient(180deg, rgba(6, 9, 22, 0.28) 0%, rgba(16, 18, 42, 0.18) 60%, rgba(5, 7, 18, 0.42) 100%),
-    url('/mountains-night.jpg') center / cover no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   opacity: 1;
 }
 
