@@ -121,7 +121,7 @@ function SkyBackdrop() {
 
 function getInitialTheme() {
   try {
-    const saved = window.localStorage.getItem('flick-works-theme')
+    const saved = window.localStorage.getItem('vansh-patel31-theme')
     if (saved === 'day' || saved === 'night') return saved
   } catch {
     // Ignore storage access errors in restricted contexts
@@ -142,7 +142,7 @@ function App() {
 
   useEffect(() => {
     try {
-      window.localStorage.setItem('flick-works-theme', theme)
+      window.localStorage.setItem('vansh-patel31-theme', theme)
     } catch {
       // Ignore storage access errors in restricted contexts
     }
@@ -217,11 +217,11 @@ function App() {
       <div className="ambient ambient-two" aria-hidden="true" />
 
       <header className="topbar">
-        <a className="brand" href="#home" aria-label="Flick-Works home">
+        <a className="brand" href="#home" aria-label="Vansh-Patel31 home">
           <span className="brand-mark">
             <BrandMark />
           </span>
-          <span>Flick-Works</span>
+          <span>Vansh-Patel31</span>
         </a>
         <div className="topbar-actions">
           <span className="secure-note">
@@ -286,7 +286,7 @@ function App() {
                   <div className="mobile-mark"><BrandMark /></div>
                   <p className="card-eyebrow">{isSignup ? 'START YOUR JOURNEY' : 'YOUR SPACE IS RIGHT HERE'}</p>
                   <h2 id="login-title">{isSignup ? 'Create account' : 'Sign in'}</h2>
-                  <p className="card-description">{isSignup ? 'Join Flick-Works in just a moment.' : 'Good to have you back.'}</p>
+                  <p className="card-description">{isSignup ? 'Join Vansh-Patel31 in just a moment.' : 'Good to have you back.'}</p>
                 </div>
 
                 <form className="login-form" onSubmit={handleSubmit}>
@@ -364,7 +364,7 @@ function App() {
                   )}
 
                   <button className="submit-button" type="submit" style={isSignup ? { marginTop: '16px' } : undefined}>
-                    <span>{isSignup ? 'Create Flick-Works account' : 'Sign in to Flick-Works'}</span>
+                    <span>{isSignup ? 'Create Vansh-Patel31 account' : 'Sign in to Vansh-Patel31'}</span>
                     <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
                       <path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.6" />
                     </svg>
@@ -417,18 +417,18 @@ function App() {
       </div>
 
       <footer className="page-footer">
-        <span>© 2026 Flick-Works</span>
+        <span>© 2026 Vansh-Patel31</span>
         <div>
           <a
             className="social-footer-link"
-            href="https://github.com/Flick-Works"
+            href="https://github.com/Vansh-Patel31"
             target="_blank"
             rel="noreferrer"
           >
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-1.05-.01-1.9-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.36-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.22 10.22 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z" />
             </svg>
-            github.com/Flick-Works
+            github.com/Vansh-Patel31
           </a>
           <a
             className="social-footer-link"

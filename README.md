@@ -1,17 +1,17 @@
-# ✨ Flick-Works — 3D Liquid Glass Login Page
+# ✨ Vansh-Patel31 — 3D Liquid Glass Login Page
 
 A modern, buttery-smooth **3D React Login & Sign-Up Page** featuring authentic Apple-style **Liquid Glass** refraction, photorealistic alpine day/night landscapes, animated sun/moon transitions, and GPU-accelerated 60fps animations.
 
 [![MIT License](https://img.shields.io/badge/License-MIT-a98cff.svg)](./LICENSE)
 [![React 19](https://img.shields.io/badge/React-19-61dafb.svg?logo=react&logoColor=white)](https://react.dev/)
 [![Vite 8](https://img.shields.io/badge/Vite-8-646cff.svg?logo=vite&logoColor=white)](https://vite.dev/)
-[![GitHub](https://img.shields.io/badge/GitHub-Flick--Works-181717.svg?logo=github)](https://github.com/Flick-Works)
+[![GitHub](https://img.shields.io/badge/GitHub-Vansh--Patel31-181717.svg?logo=github)](https://github.com/Vansh-Patel31)
 
 ---
 
 ## 📸 Live Preview
 
-![Flick-Works 3D Liquid Glass Login — Night Mode](./docs/demo-night.jpg)
+![Vansh-Patel31 3D Liquid Glass Login — Night Mode](./docs/demo-night.jpg)
 
 | 🌙 Night Mode | ☀️ Day Mode |
 | :---: | :---: |
@@ -43,7 +43,7 @@ A modern, buttery-smooth **3D React Login & Sign-Up Page** featuring authentic A
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Flick-Works/LoginScreen_React.git
+git clone https://github.com/Vansh-Patel31/LoginScreen_React.git
 cd LoginScreen_React
 
 # 2. Install dependencies
@@ -79,7 +79,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](./LICEN
 
 ## 👤 Author
 
-Made by **Vansh Patel (Flick-Works)**
+Made by **Vansh Patel (Vansh-Patel31)**
 
-- GitHub: [@Flick-Works](https://github.com/Flick-Works)
+- GitHub: [@Vansh-Patel31](https://github.com/Vansh-Patel31)
 - Instagram: [@Vansh._.patel31](https://instagram.com/Vansh._.patel31)
